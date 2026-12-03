@@ -123,11 +123,6 @@ Full Stack Developer • MERN • React Native • GenAI Engineer
 # 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ku05&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ku05&layout=compact&theme=github_dark&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
 <img src="https://streak-stats.demolab.com?user=ku05&theme=github-dark-blue&hide_border=true" />
 </p>
 
