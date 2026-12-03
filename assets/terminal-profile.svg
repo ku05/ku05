@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1000" height="560" viewBox="0 0 1000 560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#05080c"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+      .g { fill: #00ff41; }
+      .w { fill: #e6edf3; }
+      .c { fill: #58a6ff; }
+      .d { fill: #8b949e; }
+      .art { fill: #00ff41; font-size: 15px; white-space: pre; }
+      .t { font-size: 15.5px; }
+      .cursor { animation: blink 1s step-end infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="999" height="559" rx="12" fill="url(#bg)" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="999" height="38" rx="12" fill="#161b22"/>
+  <rect x="0.5" y="26" width="999" height="13" fill="#161b22"/>
+  <circle cx="24" cy="20" r="7" fill="#ff5f56"/>
+  <circle cx="46" cy="20" r="7" fill="#ffbd2e"/>
+  <circle cx="68" cy="20" r="7" fill="#27c93f"/>
+  <text x="500" y="25" text-anchor="middle" class="mono d" font-size="13">kuldeep@dev: ~ — zsh</text>
+
+  <!-- ASCII initials -->
+  <g>
+    <rect x="40" y="95" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="128" y="95" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="216" y="95" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="238" y="95" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="260" y="95" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="282" y="95" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="40" y="117" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="106" y="117" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="194" y="117" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="40" y="139" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="62" y="139" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="84" y="139" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="194" y="139" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="40" y="161" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="106" y="161" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="194" y="161" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="40" y="183" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="128" y="183" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="216" y="183" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="238" y="183" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="260" y="183" width="19" height="19" rx="2" fill="#00ff41"/>
+    <rect x="282" y="183" width="19" height="19" rx="2" fill="#00ff41"/>
+  </g>
+  <g class="mono" font-size="14">
+    <text x="40" y="270" class="d">$ whoami</text>
+    <text x="40" y="292" class="w">kuldeep-chauhan</text>
+    <text x="40" y="324" class="d">$ cat location.txt</text>
+    <text x="40" y="346" class="w">Noida, India</text>
+    <text x="40" y="378" class="d">$ uptime</text>
+    <text x="40" y="400" class="w">2.5+ years shipping code</text>
+  </g>
+
+  <line x1="340" y1="70" x2="340" y2="480" stroke="#21262d"/>
+
+  <!-- Info -->
+  <g class="mono t">
+    <text x="370" y="85" class="g" font-size="18" font-weight="700">KULDEEP CHAUHAN (ku05)</text>
+    <line x1="370" y1="97" x2="960" y2="97" stroke="#00ff41" stroke-opacity="0.5"/>
+
+    <text x="370" y="130"><tspan class="d">▸ </tspan><tspan class="w">Full Stack Developer @ </tspan><tspan class="c">Blue Brain Technologies</tspan></text>
+    <text x="370" y="162"><tspan class="d">▸ </tspan><tspan class="w">Stack: </tspan><tspan class="c">MERN</tspan><tspan class="w"> · </tspan><tspan class="c">Next.js</tspan><tspan class="w"> · </tspan><tspan class="c">React Native</tspan><tspan class="w"> · </tspan><tspan class="c">PostgreSQL + Prisma</tspan></text>
+    <text x="370" y="194"><tspan class="d">▸ </tspan><tspan class="w">GenAI: </tspan><tspan class="g">LLMs</tspan><tspan class="w">, </tspan><tspan class="g">LangChain</tspan><tspan class="w">, </tspan><tspan class="g">LangGraph</tspan><tspan class="w">, </tspan><tspan class="g">RAG</tspan><tspan class="w">, </tspan><tspan class="g">AI Agents</tspan></text>
+    <text x="370" y="226"><tspan class="d">▸ </tspan><tspan class="w">Built </tspan><tspan class="c">Vacancy Hai</tspan><tspan class="w"> — a job portal + mobile app, solo</tspan></text>
+    <text x="370" y="258"><tspan class="d">▸ </tspan><tspan class="w">E-commerce: </tspan><tspan class="c">Razorpay</tspan><tspan class="w">, </tspan><tspan class="c">Shiprocket</tspan><tspan class="w">, multi-warehouse, COD</tspan></text>
+    <text x="370" y="290"><tspan class="d">▸ </tspan><tspan class="w">Cloud: </tspan><tspan class="c">AWS</tspan><tspan class="w"> (EC2, S3, Lightsail) · </tspan><tspan class="c">Docker</tspan><tspan class="w"> · </tspan><tspan class="c">Nginx</tspan><tspan class="w"> · </tspan><tspan class="c">PM2</tspan></text>
+    <text x="370" y="322"><tspan class="d">▸ </tspan><tspan class="w">Data: </tspan><tspan class="c">MongoDB</tspan><tspan class="w"> · </tspan><tspan class="c">PostgreSQL</tspan><tspan class="w"> · </tspan><tspan class="c">Redis</tspan><tspan class="w"> · </tspan><tspan class="c">ChromaDB</tspan></text>
+    <text x="370" y="354"><tspan class="d">▸ </tspan><tspan class="w">Focus: scalable backends, clean APIs, real products</tspan></text>
+    <text x="370" y="386"><tspan class="d">▸ </tspan><tspan class="w">Open to </tspan><tspan class="g">Full Stack</tspan><tspan class="w"> &amp; </tspan><tspan class="g">GenAI Engineer</tspan><tspan class="w"> roles</tspan></text>
+  </g>
+
+  <!-- color bar -->
+  <g transform="translate(370,420)">
+    <rect width="28" height="14" fill="#ff5f56"/>
+    <rect x="30" width="28" height="14" fill="#ffbd2e"/>
+    <rect x="60" width="28" height="14" fill="#27c93f"/>
+    <rect x="90" width="28" height="14" fill="#58a6ff"/>
+    <rect x="120" width="28" height="14" fill="#bc8cff"/>
+    <rect x="150" width="28" height="14" fill="#00ff41"/>
+    <rect x="180" width="28" height="14" fill="#e6edf3"/>
+  </g>
+
+  <text x="40" y="525" class="mono" font-size="15"><tspan class="g">kuldeep@dev</tspan><tspan class="w">:</tspan><tspan class="c">~</tspan><tspan class="w">$ </tspan></text>
+  <rect x="172" y="512" width="9" height="17" class="g cursor"/>
+</svg>
